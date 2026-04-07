@@ -1,0 +1,43 @@
+/* Estilos para o container de entrada de dados do usuário */
+.input {
+    color: rgb(2, 12, 9);
+    font-size: 24px;
+    align-items: center;
+    justify-items: center;
+    border: 1px;
+    display: grid;
+}
+
+/* Estilos para o botão de cadastro */
+.btn-magic {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(189, 8, 8);
+    color: rgb(255, 255, 255);
+    border: 1px;
+    padding: 10px;
+    line-height: 1.5;
+
+
+}
+
+/* Estilos para o cabeçalho da página */
+.header {
+    font-size: 400;
+    opacity: 0.9;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    color: rgb(8, 0, 0);
+    border: 1px;
+    padding: 1;
+
+}
+
+/* Estilos para o container da lista de navegação */
+.container-lista {
+    display: grid
+    contents
+}
